@@ -2,6 +2,8 @@ export const methodInstitutions = {
   "2611.39306": ["The Hong Kong Polytechnic University", "DeepRobotics", "Shanghai Jiao Tong University", "Tsinghua University"],
   "2611.38648": ["Shanghai Jiao Tong University", "South China University of Technology", "National University of Singapore", "The Hong Kong University of Science and Technology", "Anhui Scivisual Technology Co., Ltd.", "Jilin University", "China University of Mining Technology - Xuzhou", "Northeast Forest University", "Independent Researcher"],
   "2611.38151": ["Nanyang Technological University", "Institute of Advanced Intelligence and Computing, A*STAR", "Nanjing University of Information Science and Technology", "Zhejiang University", "Moxin Technology", "Inner Mongolia University", "University of Science and Technology of China", "Tongji University", "Fudan University"],
+  "2611.36868": ["University of California, Los Angeles", "Zhejiang University", "Georgia Institute of Technology", "Amazon", "Carnegie Mellon University", "University of California, Berkeley", "Independent Researcher", "Li Auto Inc.", "University of Pittsburgh", "University of California, San Diego", "The Chinese University of Hong Kong, Shenzhen", "University of Alberta", "McGill University"],
+  "2611.34675": ["University of Hong Kong", "Zhejiang University", "Southern University of Science and Technology", "The Chinese University of Hong Kong, Shenzhen", "City University of Hong Kong"],
   "2611.33757": ["Huazhong University of Science and Technology", "Unicom Data Intelligence, China Unicom", "Xiamen University", "Beijing Jiaotong University"],
   "2610.33487": ["Tsinghua University", "AGIBOT", "Nanjing University", "Nanyang Technological University"],
   "2609.38905": ["ShanghaiTech University", "InstAdapt"],
