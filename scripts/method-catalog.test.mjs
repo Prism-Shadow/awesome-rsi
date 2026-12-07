@@ -432,3 +432,32 @@ test('RecurNav, EvoSkill3D, and VideoRSI have cleaned original abstracts, verifi
     assert.ok(methodCitationEdges.some((edge) => edge.source === '2611.38151' && edge.target === target), target);
   }
 });
+
+test('RoboEvo² and Gated RSI have cleaned original abstracts, verified taxonomy labels, and bibliography citation links', () => {
+  const citations = { '2611.34675': ['2609.38905'], '2611.36868': ['2603.28052', '2610.12424'] };
+  for (const [id, targets] of Object.entries(citations)) {
+    assert.ok(methods.some((method) => method.id === id), id);
+    assert.ok(!methodAbstracts[id].startsWith('Abstract summary'), id);
+    assert.ok(!/\\|\$|--/.test(methodAbstracts[id]), id);
+    assert.deepEqual(methodTaxonomy[id].mode, ['Offline'], id);
+    assert.deepEqual(methodTaxonomy[id].frequency, ['Batch'], id);
+    for (const target of targets) {
+      assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), `${id}->${target}`);
+    }
+  }
+  // RoboEvo²'s coding agent edits executable skills, the routing rules in its instructions, and memory, and the verified repairs also train the policy.
+  // Repairs made on separate copies of the parent harness are merged into one candidate, as ELITE's integrator merges sibling children.
+  // Code+ICL shows the agent human-teleoperated LIBERO demonstrations, as DemoEvolve's human trajectories guide its coding proposer.
+  assert.deepEqual(methodTaxonomy['2611.34675'].artifact, ['Parametric', 'Non-parametric', 'Harness code', 'Context', 'Memory', 'Skill']);
+  assert.deepEqual(methodTaxonomy['2611.34675'].topology, ['Graph']);
+  assert.deepEqual(methodTaxonomy['2611.34675'].selection, ['Artifact validation', 'Instance result', 'Benchmark score', 'Combined metrics']);
+  assert.deepEqual(methodTaxonomy['2611.34675'].updater, ['Teacher']);
+  assert.ok(methodTaxonomy['2611.34675'].source.includes('Human'));
+  // Gated RSI's language model only rewrites the policy's training program, which counts as Parametric as for Gödel Forest; its fixed-program runs update the policy from its own attempts along one lineage.
+  // The proposer's diagnosis is its own reasoning about the training program, not a judgment of the policy's attempts, so no LLM-as-a-judge label is recorded.
+  assert.deepEqual(methodTaxonomy['2611.36868'].artifact, methodTaxonomy['2609.36675'].artifact);
+  assert.deepEqual(methodTaxonomy['2611.36868'].topology, ['Sequential', 'Graph']);
+  assert.deepEqual(methodTaxonomy['2611.36868'].selection, ['Artifact validation', 'Benchmark score']);
+  assert.deepEqual(methodTaxonomy['2611.36868'].updater, ['Self', 'Teacher']);
+  assert.deepEqual(methodTaxonomy['2611.36868'].feedback, ['Score', 'Binary', 'Non-binary', 'Non-score', 'Other']);
+});
