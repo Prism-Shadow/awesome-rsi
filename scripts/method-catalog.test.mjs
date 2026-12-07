@@ -461,3 +461,28 @@ test('RoboEvo² and Gated RSI have cleaned original abstracts, verified taxonomy
   assert.deepEqual(methodTaxonomy['2611.36868'].updater, ['Self', 'Teacher']);
   assert.deepEqual(methodTaxonomy['2611.36868'].feedback, ['Score', 'Binary', 'Non-binary', 'Non-score', 'Other']);
 });
+
+test('TinyAstral and SERA have cleaned original abstracts, verified taxonomy labels, and bibliography citation links', () => {
+  const citations = { '2610.41216': ['2410.04444', '2505.22954', '2507.19457', '2609.29166', '2610.12424'], '2610.29560': ['2505.22954', '2507.19457'] };
+  for (const [id, targets] of Object.entries(citations)) {
+    assert.ok(methods.some((method) => method.id === id), id);
+    assert.ok(!methodAbstracts[id].startsWith('Abstract summary'), id);
+    assert.ok(!/\\|\$|--/.test(methodAbstracts[id]), id);
+    assert.deepEqual(methodTaxonomy[id].mode, ['Offline'], id);
+    assert.deepEqual(methodTaxonomy[id].updater, ['Teacher'], id);
+    assert.deepEqual(methodTaxonomy[id].frequency, ['Batch'], id);
+    for (const target of targets) {
+      assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), `${id}->${target}`);
+    }
+  }
+  // TinyAstral's master edits the harness of a frozen teacher; students distilled from frozen snapshots never feed back into the loop.
+  // Its paired gate pairs a gain bound with a veto on regressions in untriggered pairs, as SIR-Agent pairs quality gain with a regression bound.
+  assert.deepEqual(methodTaxonomy['2610.41216'].artifact, ['Non-parametric', 'Harness code', 'Context', 'Memory']);
+  assert.deepEqual(methodTaxonomy['2610.41216'].selection, ['Artifact validation', 'Benchmark score', 'Combined metrics']);
+  assert.deepEqual(methodTaxonomy['2610.41216'].scope, ['General', 'Specialized']);
+  // SERA revises guidance, assessment criteria, and registered control rules per task; its runtime rejects unregistered code plugins.
+  // Its runtime loads only registered components and real-robot corrections pass human review, alongside panel gains and a no-regression fallback.
+  assert.deepEqual(methodTaxonomy['2610.29560'].artifact, ['Non-parametric', 'Context', 'Skill']);
+  assert.deepEqual(methodTaxonomy['2610.29560'].selection, ['Artifact validation', 'Benchmark score', 'Combined metrics']);
+  assert.ok(methodTaxonomy['2610.29560'].source.includes('Human'));
+});
