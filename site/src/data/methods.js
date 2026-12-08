@@ -1,5 +1,25 @@
 export const methods = [
   {
+    id: "2611.13034",
+    nickname: "RoboACE",
+    title: "RoboACE: Adversarial Co-Evolution for Robot Self-Improvement",
+    authors: ["Delin Zhao", "Zhengrong Yue", "Junlin He", "Yali Wang"], authorCount: 4,
+    published: "2026-11-09", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-08",
+    summary: "Co-evolves a curriculum harness and an execution harness around frozen foundation models in alternating phases. The curriculum side fixes a snapshot of LIBERO practice that exposes current execution gaps; the execution optimizer then diagnoses failures on it, revises prompts, code skills, tools, and retrievable manuals, and weighs successes, regressions, reuse, and cost before installing a candidate or keeping the stable version.",
+    summaryZh: "围绕冻结的基础模型交替演化课程 Harness 与执行 Harness。课程侧针对当前执行能力的缺口选择 LIBERO 练习并固定为对比快照；随后执行优化器在该快照上诊断失败，修订提示词、代码技能、工具与可检索手册，并权衡成功、退化、复用与成本，再决定安装候选版本或保留稳定版本。",
+  },
+  {
+    id: "2611.10510",
+    nickname: "ReSkill",
+    title: "ReSkill: Selective Self-Improvement for Robot Manipulation",
+    authors: ["Zheng Sun", "Zhihao Li", "Zhuo Li", "Wenrui Liu", "Xin Wang", "Fei Chen"], authorCount: 6,
+    published: "2026-11-07", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-08",
+    summary: "Builds an object-centric task-graph program over a shared skill library for each compositional manipulation task. During development, coding agents use node-level execution records to revise the graph or a repeatedly failing skill, adopt a candidate only after full-task scoring and paired comparison with the incumbent on orchestrator-only model-selection layouts, and promote validated skills to later tasks; the deployed program is frozen and calls no agent.",
+    summaryZh: "为每个组合式操作任务构建基于共享技能库、以物体为中心的任务图程序。开发阶段由编码 Agent 依据节点级执行记录修订任务图或反复失败的技能，候选版本须经完整任务评分，并在仅编排 Agent 可见的模型选择布局上与现任版本配对比较后才被采纳，验证过的技能进入共享库供后续任务复用；部署的程序冻结，运行时不调用 Agent。",
+  },
+  {
     id: "2611.39306",
     nickname: "RecurNav",
     title: "RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory",
