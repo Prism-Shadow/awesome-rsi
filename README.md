@@ -38,7 +38,7 @@ Awesome RSI collects **benchmarks, methods, and systems for Recursive Self-Impro
 
 <!-- BEGIN GENERATED COUNTS -->
 
-**166 method papers · 34 benchmark papers · 3 systems**
+**166 method papers · 34 benchmark papers · 4 systems**
 
 <!-- END GENERATED COUNTS -->
 
@@ -80,6 +80,7 @@ The student's model parameters are updated to improve task performance. This inc
 
 | Paper or project | Publication |
 | :--- | :--- |
+| [NS-RSI: Null-Space Recursive Self-Improvement Framework and Local Shadow-Adapter Daemon](https://github.com/l4rp7/ns-rsi) | Project · v0.4.1 |
 | [Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation](https://arxiv.org/abs/2611.36868) | arXiv preprint |
 | [VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation](https://arxiv.org/abs/2611.38151) | arXiv preprint |
 | [RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) | arXiv preprint |
