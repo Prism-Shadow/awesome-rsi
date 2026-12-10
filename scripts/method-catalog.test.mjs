@@ -530,3 +530,18 @@ test('CytoCoScientist has its original abstract, verified taxonomy labels, and b
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
   }
 });
+
+test('NovaHarness has its original abstract, verified taxonomy labels, and bibliography citation links', () => {
+  const id = '2612.07186';
+  assert.ok(methods.some((method) => method.id === id));
+  assert.ok(!methodAbstracts[id].startsWith('Abstract summary'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Harness code', 'Context', 'Memory', 'Skill']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Sequential', 'Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Artifact validation', 'Benchmark score', 'Combined metrics']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  for (const target of ['2505.22954', '2507.19457', '2603.28052', '2606.09498', '2609.14857', '2610.26770']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
+  }
+});

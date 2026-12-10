@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.07186",
+    nickname: "NovaHarness",
+    title: "NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses",
+    authors: ["Ziyang He", "Yong Hu"], authorCount: 2,
+    published: "2026-12-04", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-10",
+    summary: "Evolves financial agent harnesses by contrasting high- and low-scoring runs (or equal-score high- and low-cost runs) of the same task along a seven-link financial evidence chain with executable failure-separation predicates, and evaluates up to eight candidate edits jointly in a randomized on/off pool via fixed-effects OLS before two-level non-inferiority, as-of cutoff, and permutation-calibrated validation checks merge passing changes.",
+    summaryZh: "通过对比同一金融任务的高低分轨迹（或同分高低成本轨迹），沿七环金融证据链定位分叉步骤并生成区分失败与参考轨迹的可执行谓词；将最多 8 个候选改法放入同一随机开关池并发混测，以固定效应回归同时估计各改法主效应，并通过得分与成本双向非劣、防未来日期穿越及验证集置换校准两级准入后三路合并入新版本。",
+  },
+  {
     id: "2611.37495",
     nickname: "CytoCoScientist",
     title: "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",

@@ -38,7 +38,7 @@ Awesome RSI collects **benchmarks, methods, and systems for Recursive Self-Impro
 
 <!-- BEGIN GENERATED COUNTS -->
 
-**166 method papers · 34 benchmark papers · 3 systems**
+**167 method papers · 34 benchmark papers · 3 systems**
 
 <!-- END GENERATED COUNTS -->
 
@@ -114,6 +114,7 @@ Executable agent, harness, control-flow, self-improvement, or tool code is modif
 
 | Paper or project | Publication |
 | :--- | :--- |
+| [NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses](https://arxiv.org/abs/2612.07186) | arXiv preprint |
 | [EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents](https://arxiv.org/abs/2611.38648) | arXiv preprint |
 | [CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research](https://arxiv.org/abs/2611.37495) | arXiv preprint |
 | [VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation](https://arxiv.org/abs/2611.38151) | arXiv preprint |
@@ -200,6 +201,7 @@ Prompts or working context are updated. Observations, feedback, and experience c
 
 | Paper or project | Publication |
 | :--- | :--- |
+| [NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses](https://arxiv.org/abs/2612.07186) | arXiv preprint |
 | [RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory](https://arxiv.org/abs/2611.39306) | arXiv preprint |
 | [EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents](https://arxiv.org/abs/2611.38648) | arXiv preprint |
 | [CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research](https://arxiv.org/abs/2611.37495) | arXiv preprint |
@@ -340,6 +342,7 @@ Information or experience is stored, updated, and retrieved across steps, trajec
 
 | Paper or project | Publication |
 | :--- | :--- |
+| [NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses](https://arxiv.org/abs/2612.07186) | arXiv preprint |
 | [RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory](https://arxiv.org/abs/2611.39306) | arXiv preprint |
 | [EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents](https://arxiv.org/abs/2611.38648) | arXiv preprint |
 | [CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research](https://arxiv.org/abs/2611.37495) | arXiv preprint |
@@ -437,6 +440,7 @@ Reusable strategies, procedures, workflows, or skill resources are created and r
 
 | Paper or project | Publication |
 | :--- | :--- |
+| [NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses](https://arxiv.org/abs/2612.07186) | arXiv preprint |
 | [RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory](https://arxiv.org/abs/2611.39306) | arXiv preprint |
 | [EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents](https://arxiv.org/abs/2611.38648) | arXiv preprint |
 | [CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research](https://arxiv.org/abs/2611.37495) | arXiv preprint |
