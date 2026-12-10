@@ -486,3 +486,32 @@ test('TinyAstral and SERA have cleaned original abstracts, verified taxonomy lab
   assert.deepEqual(methodTaxonomy['2610.29560'].selection, ['Artifact validation', 'Benchmark score', 'Combined metrics']);
   assert.ok(methodTaxonomy['2610.29560'].source.includes('Human'));
 });
+
+test('ReSkill and RoboACE have original abstracts, verified taxonomy labels, and bibliography citation links', () => {
+  for (const id of ['2611.10510', '2611.13034']) {
+    assert.ok(methods.some((method) => method.id === id), id);
+    assert.ok(!methodAbstracts[id].startsWith('Abstract summary'), id);
+    assert.ok(!/\\|\$|--/.test(methodAbstracts[id]), id);
+    assert.deepEqual(methodTaxonomy[id].mode, ['Offline'], id);
+    assert.deepEqual(methodTaxonomy[id].selection, ['Benchmark score', 'Combined metrics'], id);
+    assert.deepEqual(methodTaxonomy[id].updater, ['Teacher'], id);
+    assert.deepEqual(methodTaxonomy[id].frequency, ['Batch'], id);
+  }
+  // ReSkill's coding agents revise task-graph code and a shared skill library only during development; the frozen program calls no agent and trains no network.
+  // Validated changes are transplanted across parallel candidates and tasks, and the reported RoboDojo results include the evaluations that selected versions.
+  // Development agents diagnose failures themselves and never see model-selection records, and no separate LLM judges the program.
+  assert.deepEqual(methodTaxonomy['2611.10510'].artifact, ['Non-parametric', 'Harness code', 'Skill']);
+  assert.deepEqual(methodTaxonomy['2611.10510'].topology, ['Graph']);
+  assert.deepEqual(methodTaxonomy['2611.10510'].scope, ['General', 'Specialized']);
+  assert.deepEqual(methodTaxonomy['2611.10510'].source, ['Benchmark', 'Train/dev set', 'Environment', 'Executable verifier']);
+  assert.deepEqual(methodTaxonomy['2611.10510'].feedback, ['Score', 'Binary', 'Non-binary', 'Non-score', 'Other']);
+  // RoboACE's optimizers revise prompts, code skills, tools, and retrievable manuals around frozen models, and its Strategic Advisor reviews the longer revision history.
+  // Curriculum-harness revisions are teacher-side, and development stays on LIBERO practice conditions that are disjoint from every evaluation panel.
+  assert.deepEqual(methodTaxonomy['2611.13034'].artifact, ['Non-parametric', 'Harness code', 'Context', 'Memory', 'Skill']);
+  assert.deepEqual(methodTaxonomy['2611.13034'].topology, ['Sequential', 'Graph']);
+  assert.ok(!methodTaxonomy['2611.13034'].source.includes('Benchmark'));
+  assert.ok(methodTaxonomy['2611.13034'].feedback.includes('LLM-as-a-judge'));
+  for (const target of ['2610.12424', '2610.29560']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === '2611.13034' && edge.target === target), `2611.13034->${target}`);
+  }
+});
