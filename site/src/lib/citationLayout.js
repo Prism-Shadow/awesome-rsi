@@ -4,7 +4,7 @@ export function clamp(value, minimum, maximum) {
 
 // The spacious canvas grows with the paper count so every node + label box still finds a free slot.
 export function spaciousGraphHeight(count) {
-  return Math.max(820, Math.round(660 * Math.sqrt(count / 32)));
+  return Math.max(820, Math.round(680 * Math.sqrt(count / 32)));
 }
 
 // Camera math shares the same dimensions as layout and SVG viewBox.
