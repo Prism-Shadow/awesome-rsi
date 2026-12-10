@@ -515,3 +515,18 @@ test('ReSkill and RoboACE have original abstracts, verified taxonomy labels, and
     assert.ok(methodCitationEdges.some((edge) => edge.source === '2611.13034' && edge.target === target), `2611.13034->${target}`);
   }
 });
+
+test('CytoCoScientist has its original abstract, verified taxonomy labels, and bibliography citation links', () => {
+  const id = '2611.37495';
+  assert.ok(methods.some((method) => method.id === id));
+  assert.ok(!methodAbstracts[id].startsWith('Abstract summary'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Harness code', 'Context', 'Memory', 'Skill']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Online']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Artifact validation', 'Instance result', 'Benchmark score', 'Combined metrics']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Joint']);
+  for (const target of ['2409.07429', '2502.12110', '2505.22954', '2506.10943', '2507.19457', '2509.25140', '2510.04618', '2603.28052', '2608.07645', '2608.15071', '2608.24876', '2611.15276']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
+  }
+});

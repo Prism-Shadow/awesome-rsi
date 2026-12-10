@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2611.37495",
+    nickname: "CytoCoScientist",
+    title: "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+    authors: ["Jun Huo", "Junjie Pang", "Kai Liao", "Ruofan Jin", "Chuan Wang", "Yue Wang", "Xiaofeng Shi", "Di Wang", "Qiuyi Li", "Yuan He", "Yan Gao", "Xiaorong Zhang", "Meng Sun", "Qian Zhang", "Yong Zhang", "Ziqing Deng", "Yuxiang Li", "Tao Qin", "Xun Xu", "Haiguang Liu", "Qijin Yin", "Shaoshuai Li"], authorCount: 22,
+    published: "2026-11-27", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-10",
+    summary: "Drives within-task recursive self-improvement for long-horizon biological research around a persistent research state: a central main agent delegates evidence acquisition, hypothesis evolution, program evolution, bioinformatics analysis, and manuscript drafting to isolated subagents over explicit DAG candidate search spaces, gates pool updates and study completion through deterministic checks, independent LLM domain review, and outer-loop meta-review, and maintains a revisable timeline, three-tier provenance-linked memory, and on-demand domain skills.",
+    summaryZh: "围绕持久研究状态实现长程自主生物研究的任务内递归自改进：主智能体将文献取证、假设演化、算法程序演化、生信分析与论文撰写委派给隔离上下文的子智能体，在显式有向无环图候选空间中追踪单亲修改、多亲重组与历史节点重评，经确定性校验、独立领域模型方法学审查与外环元评审拦截数据泄漏或伪重复并完成结项门控，同时维护可修订时间线、三层溯源研究记忆与按需演化的生信技能。",
+  },
+  {
     id: "2611.13034",
     nickname: "RoboACE",
     title: "RoboACE: Adversarial Co-Evolution for Robot Self-Improvement",
