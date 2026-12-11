@@ -370,8 +370,8 @@ test('RIO links to its alphaXiv page and has its original abstract and verified 
 });
 
 test('an optimizer rewriting its own procedure is labeled only by its role toward the student', () => {
-  // SePO, Hyperagents, Escher-Loop, Red Queen Gödel Machine, VERSE, HMED, Skill∞, VbD, SIR-Agent, and SkillPlumber also revise their own optimizer or evaluator.
-  for (const id of ['2606.04465', '2603.19461', '2604.23472', '2606.26294', '2610.02616', '2610.07979', '2610.35434', '2611.15276', '2611.27285', '2611.25429']) {
+  // SePO, Hyperagents, Escher-Loop, Red Queen Gödel Machine, VERSE, HMED, Skill∞, VbD, SIR-Agent, SkillPlumber, and ErrorBook-RSI also revise their own optimizer or evaluator.
+  for (const id of ['2606.04465', '2603.19461', '2604.23472', '2606.26294', '2610.02616', '2610.07979', '2610.35434', '2611.15276', '2611.27285', '2611.25429', '2612.16674']) {
     assert.deepEqual(methodTaxonomy[id].updater, ['Teacher'], id);
   }
   // HGM and ELITE reuse DGM's self-modification step: a separate diagnosis/hypothesis call directs the agent's edits to its own code.
@@ -542,6 +542,21 @@ test('NovaHarness has its original abstract, verified taxonomy labels, and bibli
   assert.deepEqual(methodTaxonomy[id].selection, ['Artifact validation', 'Benchmark score', 'Combined metrics']);
   assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
   for (const target of ['2505.22954', '2507.19457', '2603.28052', '2606.09498', '2609.14857', '2610.26770']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
+  }
+});
+
+test('ErrorBook-RSI has its cleaned original abstract, verified taxonomy labels, and bibliography citation links', () => {
+  const id = '2612.16674';
+  assert.ok(methods.some((method) => method.id === id));
+  assert.ok(!methodAbstracts[id].startsWith('Abstract summary'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Harness code', 'Context']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Sequential']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Combined metrics']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  for (const target of ['2409.07429', '2410.04444', '2505.22954', '2507.19457', '2509.25140', '2510.21614', '2603.19461', '2603.28052', '2609.24972']) {
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
   }
 });

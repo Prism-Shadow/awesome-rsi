@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.16674",
+    nickname: "ErrorBook-RSI",
+    title: "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+    authors: ["Yizhuo Li", "Hongliang Sun", "Bolin Zhang", "Yao Zhu", "Qingbin Liu", "Dianhui Chu", "Zhiying Tu", "Dianbo Sui"], authorCount: 8,
+    published: "2026-12-10", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-11",
+    summary: "Compiles parent–candidate validation differences into a two-ledger Error Book that separates collateral regressions to fix from newly solved items to keep, runs one surgical LLM repair call, and gates acceptance on net gain, seed-anchor regression bounds, and parent self-noise at both the task-agent level (EB-Task) and the domain-agnostic meta-improver level (EB-Meta).",
+    summaryZh: "将修改前后在验证集上的结果差异整理为区分“需修复的退步样本”与“需保留的新增答对样本”的双账本错题本（Error Book），执行一次针对性修补，并结合净收益、原有能力退步上限及旧版本自身重复运行波动进行门控验收，同时作用于任务 Agent（EB-Task）与跨领域元修改器（EB-Meta）的递归演化。",
+  },
+  {
     id: "2612.07186",
     nickname: "NovaHarness",
     title: "NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses",
