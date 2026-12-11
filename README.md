@@ -659,6 +659,10 @@ If you find this collection useful, please cite our survey:
 }
 ```
 
+## Contributing & RFCs
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [`rfcs/README.md`](rfcs/README.md). Coding agents and contributors should use the bundled [`artspec-rfcs`](.agents/skills/artspec-rfcs/SKILL.md) and [`artspec-changelog`](.agents/skills/artspec-changelog/SKILL.md) skills under `.agents/skills/`.
+
 ## WeChat Group
 
 Scan the QR code to join the Awesome RSI discussion group.

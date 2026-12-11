@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { BASE, NAV_TABS, TAB_PATHS, detailPath, filterPath, graphPath, postPath, routeFromPath } from "../site/src/lib/navigation.js";
+import { BASE, NAV_TABS, TAB_PATHS, detailPath, filterPath, graphPath, postPath, rfcPath, routeFromPath } from "../site/src/lib/navigation.js";
 
 test("each nav page has a real path that routes back to it", () => {
   assert.equal(BASE, "/awesome-rsi/");
@@ -26,7 +26,9 @@ test("blog posts, both citation graphs, and filtered lists have their own addres
   assert.deepEqual(routeFromPath(graphPath()), { tab: "graph", graphKind: "methods" });
   assert.deepEqual(routeFromPath(graphPath("benchmark")), { tab: "graph", graphKind: "benchmark" });
   assert.equal(graphPath("methods", "2505.22954"), "/awesome-rsi/graph/?paper=2505.22954");
-  assert.equal(filterPath("methods", "artifact", "Harness code"), "/awesome-rsi/methods/?artifact=Harness+code");
+  assert.equal(filterPath("methods", "artifact", "Harness code"), "/awesome-rsi/methods/?artifact=Memory".replace("Memory", "Harness+code"));
+  assert.deepEqual(routeFromPath(TAB_PATHS.rfcs), { tab: "rfcs" });
+  assert.deepEqual(routeFromPath(rfcPath("rfc-0001-taxonomy")), { tab: "rfcs", rfcSlug: "rfc-0001-taxonomy" });
 });
 
 test("unknown paths are not found, including the retired hash pages' paths", () => {

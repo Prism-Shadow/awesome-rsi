@@ -8,9 +8,10 @@ export const TAB_PATHS = {
   methods: `${BASE}methods/`,
   papers: `${BASE}benchmarks/`,
   graph: `${BASE}graph/`,
+  rfcs: `${BASE}rfcs/`,
 };
 
-export const NAV_TABS = ["home", "methods", "papers", "graph"];
+export const NAV_TABS = ["home", "methods", "papers", "graph", "rfcs"];
 
 // Detail pages sit under their list: methods/<id>/ for methods and systems, benchmarks/<id>/ for benchmarks.
 const COLLECTION_TABS = { methods: "methods", benchmarks: "papers" };
@@ -27,7 +28,12 @@ export function routeFromPath(pathname = BASE) {
   }
   if (section === "graph" && (!item || item === "benchmarks")) return { tab: "graph", graphKind: item ? "benchmark" : "methods" };
   if (section === "blog" && item) return { tab: "blog", postId: item };
+  if (section === "rfcs") return item ? { tab: "rfcs", rfcSlug: item } : { tab: "rfcs" };
   return { tab: "notFound" };
+}
+
+export function rfcPath(slug) {
+  return `${BASE}rfcs/${encodeURIComponent(slug)}/`;
 }
 
 export function detailPath(collection, id) {

@@ -55,7 +55,7 @@ test("benchmark summaries take the first sentence in either language", () => {
 
 test("the build writes one titled page per address, from the real index.html", async () => {
   const pages = staticPages();
-  assert.equal(pages.length, 5 + catalogEntries.length + blogPosts.length);
+  assert.equal(pages.length, 6 + catalogEntries.length + blogPosts.length);
   assert.equal(new Set(pages.map(({ path }) => path)).size, pages.length);
   for (const page of pages) assert.notEqual(routeFromPath(page.path).tab, "notFound", page.path);
   const template = await readFile(new URL("../site/index.html", import.meta.url), "utf8");

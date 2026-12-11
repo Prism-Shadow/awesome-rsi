@@ -39,6 +39,11 @@ export function staticPages() {
       title: titled(`${tabs.graph}: ${tabs.papers}`),
       description: "Citations among the collection's benchmark papers.",
     },
+    {
+      path: TAB_PATHS.rfcs,
+      title: titled(tabs.rfcs),
+      description: "Design RFCs and taxonomy/data contracts for Awesome RSI, managed with artspec.",
+    },
     ...catalogEntries.map((entry) => ({
       path: detailPath(entry.collection, entry.id),
       title: titled(entryTitle(entry)),
