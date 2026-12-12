@@ -1,5 +1,25 @@
 export const methods = [
   {
+    id: "2612.16674",
+    nickname: "ErrorBook-RSI",
+    title: "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+    authors: ["Yizhuo Li", "Hongliang Sun", "Bolin Zhang", "Yao Zhu", "Qingbin Liu", "Dianhui Chu", "Zhiying Tu", "Dianbo Sui"], authorCount: 8,
+    published: "2026-12-10", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-11",
+    summary: "Compiles parent–candidate validation differences into a two-ledger Error Book that separates collateral regressions to fix from newly solved items to keep, runs one surgical LLM repair call, and gates acceptance on net gain, seed-anchor regression bounds, and parent self-noise at both the task-agent level (EB-Task) and the domain-agnostic meta-improver level (EB-Meta).",
+    summaryZh: "将修改前后在验证集上的结果差异整理为区分“需修复的退步样本”与“需保留的新增答对样本”的双账本错题本（Error Book），执行一次针对性修补，并结合净收益、原有能力退步上限及旧版本自身重复运行波动进行门控验收，同时作用于任务 Agent（EB-Task）与跨领域元修改器（EB-Meta）的递归演化。",
+  },
+  {
+    id: "2612.07186",
+    nickname: "NovaHarness",
+    title: "NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses",
+    authors: ["Ziyang He", "Yong Hu"], authorCount: 2,
+    published: "2026-12-04", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-10",
+    summary: "Evolves financial agent harnesses by contrasting high- and low-scoring runs (or equal-score high- and low-cost runs) of the same task along a seven-link financial evidence chain with executable failure-separation predicates, and evaluates up to eight candidate edits jointly in a randomized on/off pool via fixed-effects OLS before two-level non-inferiority, as-of cutoff, and permutation-calibrated validation checks merge passing changes.",
+    summaryZh: "通过对比同一金融任务的高低分轨迹（或同分高低成本轨迹），沿七环金融证据链定位分叉步骤并生成区分失败与参考轨迹的可执行谓词；将最多 8 个候选改法放入同一随机开关池并发混测，以固定效应回归同时估计各改法主效应，并通过得分与成本双向非劣、防未来日期穿越及验证集置换校准两级准入后三路合并入新版本。",
+  },
+  {
     id: "2611.37495",
     nickname: "CytoCoScientist",
     title: "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
