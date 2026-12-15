@@ -560,3 +560,19 @@ test('ErrorBook-RSI has its cleaned original abstract, verified taxonomy labels,
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
   }
 });
+
+test('ExperienceCompiler has its original abstract, verified taxonomy labels, and bibliography citation links', () => {
+  const id = '2612.22033';
+  assert.ok(methods.some((method) => method.id === id));
+  assert.ok(!methodAbstracts[id].startsWith('Abstract summary'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Harness code', 'Context', 'Memory', 'Skill']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Sequential']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Artifact validation', 'Instance result']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Batch']);
+  for (const target of ['2409.07429', '2505.22954', '2507.19457', '2508.06433', '2509.25140', '2510.04618', '2603.19461', '2603.28052', '2604.25850', '2607.19592', '2608.15071']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
+  }
+});
