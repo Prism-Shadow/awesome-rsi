@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.22033",
+    nickname: "ExperienceCompiler",
+    title: "ExperienceCompiler: Grounding Agent Experience in Verified Instances",
+    authors: ["Hongjun Xu", "Jiaxin Bai"], authorCount: 2,
+    published: "2026-12-14", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-14",
+    summary: "Stores each solved task with its initial workspace, executable trace, and verified final state as an experience instance, compiles clusters of related instances into parameterized Python tools that stay linked to all source instances, gates cross-batch tool revisions on signature compatibility and full-cluster sandbox regression replay, and derives nearest-neighbor routing and runtime domain/status guards from the linked instances.",
+    summaryZh: "将每个成功求解任务的初始环境状态、可执行轨迹与经验证的最终状态存为经验实例，把相似实例聚类编译为与全部源实例保持关联的参数化工具；跨批次修订时须满足参数签名向后兼容并通过关联实例全集沙盒回归重放，同时由关联实例导出最近邻路由与运行时状态/实体域守卫。",
+  },
+  {
     id: "2612.16674",
     nickname: "ErrorBook-RSI",
     title: "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
