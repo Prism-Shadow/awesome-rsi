@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2610.17718",
+    nickname: "ECG-RSI",
+    title: "ECG-RSI: Recursive Self-Improvement through Targeted Electrocardiogram Waveform Evolution",
+    authors: ["Xiaoliang Wang", "Zhuo Chen", "Chuanyang Zheng", "Jiangwei Lao", "Quanbin Wang", "Honglin Lin", "Jiajia Liu", "Zhihong Lu", "Hao Jin", "Jian Wang", "Jinjie Gu", "Lijun Wu"], authorCount: 12,
+    published: "2026-10-13", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-14",
+    summary: "Improves ECG learners across rounds by turning their measured errors into targeted, waveform-verified training examples: construction failures revise editing operators and reusable generation skills, while separate feedback and selection sets guide same-parent training branches and promote the best eligible model for the next round.",
+    summaryZh: "把心电模型的错误转化为针对性、经波形重测验证的训练样本：构造失败用于修订编辑算子和可复用的出题技能，互不重叠的反馈集与选择集分别指导同源分支训练和模型晋级，保留的模型进入下一轮。",
+  },
+  {
     id: "2612.22033",
     nickname: "ExperienceCompiler",
     title: "ExperienceCompiler: Grounding Agent Experience in Verified Instances",
