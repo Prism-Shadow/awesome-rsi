@@ -592,3 +592,19 @@ test('ECG-RSI has its original abstract, verified taxonomy labels, and bibliogra
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
   }
 });
+
+test('Skill-SEC has its cleaned original abstract, verified taxonomy labels, and bibliography citation links', () => {
+  const id = '2612.20695';
+  assert.ok(methods.some((method) => method.id === id));
+  assert.ok(!methodAbstracts[id].startsWith('Abstract summary'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Context', 'Skill']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Sequential']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['No validation']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Event']);
+  for (const target of ['2409.07429', '2504.07952', '2507.19457', '2509.25140', '2510.04618']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
+  }
+});

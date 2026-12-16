@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.20695",
+    nickname: "Skill-SEC",
+    title: "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
+    authors: ["Wenzhe Zhang", "Jiaxin Qi", "Jiaying Li", "Baisheng Lai", "Jianqiang Huang"], authorCount: 5,
+    published: "2026-12-13", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-14",
+    summary: "Alternates uniform exploration with Skill-conditioned task selection that ranks unexecuted training tasks by falsifiable failure hypotheses, repair-pattern failure rates, diversity, and length, applies atomic Skill edits on failures via contrastive empty-Skill diagnosis without validation gating, and resets trailing observation windows on each edit until adjacent windows stabilize to stop evolution early.",
+    summaryZh: "交替执行随机探索与基于当前技能及修订历史的定向选题（结合可证伪失败假设、修补模式失败率、多样性与长度评分），在任务失败时对照无技能诊断轨迹执行原子级技能修订且无需验证门控，并在每次修订后重置观测窗口，直至相邻窗口在固定技能下的失败率趋于稳定后提前终止进化。",
+  },
+  {
     id: "2610.17718",
     nickname: "ECG-RSI",
     title: "ECG-RSI: Recursive Self-Improvement through Targeted Electrocardiogram Waveform Evolution",
