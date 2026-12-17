@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.19018",
+    nickname: "HarnessKG",
+    title: "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    authors: ["João Viterbo Vieira", "José P. Carvalho", "A. Pedro Aguiar"], authorCount: 3,
+    published: "2026-12-11", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-17",
+    summary: "Evolves an external knowledge hypergraph for a frozen executor by compiling builder-authored label cues, training exemplars, and confusion-cluster disambiguation rules into n-ary hyperedges, maintaining an instance-frontier archive, recombining complementary archive members via label-block crossover, and screening candidates on authoring-fold failures before shrunk selection-fold ranking.",
+    summaryZh: "围绕冻结执行模型进化外部知识超图记忆：将构建器编写的类别判别线索、训练示例与易混类别区分规则编译为多元超边，保留独有答对验证题的互补记忆档案，通过按类别块交叉重组互补版本，并在分层筛选后依据排除编写折的收缩验证得分选出最终记忆。",
+  },
+  {
     id: "2612.25663",
     nickname: "NavRSI",
     title: "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",

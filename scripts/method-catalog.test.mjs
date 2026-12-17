@@ -627,3 +627,19 @@ test('NavRSI has its cleaned original abstract, verified taxonomy labels, and bi
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
   }
 });
+
+test('HarnessKG has its original abstract, verified taxonomy labels, and bibliography citation links', () => {
+  const id = '2612.19018';
+  assert.ok(methods.some((method) => method.id === id));
+  assert.ok(!methodAbstracts[id].startsWith('Abstract summary'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Context', 'Memory']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Online', 'Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Sequential', 'Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Benchmark score', 'Combined metrics', 'No validation']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Trajectory', 'Batch']);
+  for (const target of ['2502.12110', '2504.07952', '2505.22954', '2507.19457', '2510.04618', '2601.21557', '2603.28052']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
+  }
+});
