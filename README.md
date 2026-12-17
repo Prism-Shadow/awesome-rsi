@@ -38,7 +38,7 @@ Awesome RSI collects **benchmarks, methods, and systems for Recursive Self-Impro
 
 <!-- BEGIN GENERATED COUNTS -->
 
-**172 method papers · 34 benchmark papers · 3 systems**
+**173 method papers · 34 benchmark papers · 3 systems**
 
 <!-- END GENERATED COUNTS -->
 
@@ -208,6 +208,7 @@ Prompts or working context are updated. Observations, feedback, and experience c
 | [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.25663) | arXiv preprint |
 | [ExperienceCompiler: Grounding Agent Experience in Verified Instances](https://arxiv.org/abs/2612.22033) | arXiv preprint |
 | [Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](https://arxiv.org/abs/2612.20695) | arXiv preprint |
+| [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018) | arXiv preprint |
 | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](https://arxiv.org/abs/2612.16674) | arXiv preprint |
 | [NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses](https://arxiv.org/abs/2612.07186) | arXiv preprint |
 | [RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory](https://arxiv.org/abs/2611.39306) | arXiv preprint |
@@ -351,6 +352,7 @@ Information or experience is stored, updated, and retrieved across steps, trajec
 | Paper or project | Publication |
 | :--- | :--- |
 | [ExperienceCompiler: Grounding Agent Experience in Verified Instances](https://arxiv.org/abs/2612.22033) | arXiv preprint |
+| [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018) | arXiv preprint |
 | [NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses](https://arxiv.org/abs/2612.07186) | arXiv preprint |
 | [RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory](https://arxiv.org/abs/2611.39306) | arXiv preprint |
 | [EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents](https://arxiv.org/abs/2611.38648) | arXiv preprint |
