@@ -608,3 +608,22 @@ test('Skill-SEC has its cleaned original abstract, verified taxonomy labels, and
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
   }
 });
+
+test('NavRSI has its cleaned original abstract, verified taxonomy labels, and bibliography citation links', () => {
+  const id = '2612.25663';
+  assert.ok(methods.some((method) => method.id === id));
+  assert.ok(!methodAbstracts[id].startsWith('Abstract summary'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Harness code', 'Context']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Artifact validation', 'Combined metrics']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  assert.deepEqual(methodTaxonomy[id].source, ['Train/dev set', 'Environment', 'Executable verifier', 'LLM feedback']);
+  assert.deepEqual(methodTaxonomy[id].feedback, ['Score', 'Binary', 'Non-binary', 'Non-score', 'Other']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Batch']);
+  assert.deepEqual(methodTaxonomy[id].scope, ['Specialized']);
+  for (const target of ['2603.28052', '2507.19457', '2504.07952', '2510.04618', '2609.30967', '2610.26770']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
+  }
+});

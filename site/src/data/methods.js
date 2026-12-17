@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.25663",
+    nickname: "NavRSI",
+    title: "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+    authors: ["Chengzhi Liu", "Zhuo Liu", "Yichen Guo"], authorCount: 9,
+    published: "2026-12-16", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-17",
+    summary: "Uses the evolving Pareto frontier to choose underperforming objectives or sparsely covered trade-off regions as search directions, maintains a teacher-side natural-language NavSkill base distilled from prior successes and failures to guide targeted edits to five harness hooks, screens candidates with pilot evaluations before full multi-objective evaluation, and freezes the final validation frontier for held-out testing.",
+    summaryZh: "利用持续更新的 Pareto 前沿选择表现较弱的优化目标或覆盖不足的权衡区域作为搜索方向，并把历史成功与失败经验蒸馏成教师侧自然语言 NavSkill 技能库以指导五类 Harness Hook 的定向修改；候选先在共享子集上试点筛选再做完整多目标评测，最终在验证前沿上冻结后仅于留出测试集评估一次。",
+  },
+  {
     id: "2612.20695",
     nickname: "Skill-SEC",
     title: "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
