@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import { artspecRfcPlugin } from "artspec/vite";
 
 const BASE = "/awesome-rsi/";
 
@@ -73,5 +74,15 @@ function staticPages() {
 // base must match the GitHub Pages project path: https://<org>.github.io/awesome-rsi/
 export default defineConfig({
   base: BASE,
-  plugins: [react(), heroNetwork(), staticPages()],
+  plugins: [
+    react(),
+    heroNetwork(),
+    artspecRfcPlugin({
+      virtualId: "virtual:awesome-rsi-rfc-prs",
+      offline: process.env.AWESOME_RSI_RFCS_OFFLINE === "1" || process.env.ARTSPEC_OFFLINE === "1",
+      force: process.env.AWESOME_RSI_RFCS_REFRESH === "1" || process.env.ARTSPEC_REFRESH === "1",
+    }),
+    staticPages(),
+  ],
+  server: { fs: { allow: [".."] } },
 });

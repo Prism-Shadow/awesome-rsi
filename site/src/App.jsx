@@ -4,6 +4,7 @@ import BlogTab from "./components/BlogTab.jsx";
 import PapersTab from "./components/PapersTab.jsx";
 import MethodsTab from "./components/MethodsTab.jsx";
 import GraphTab from "./components/GraphTab.jsx";
+import RfcsTab from "./components/RfcsTab.jsx";
 import PaperDetail from "./components/PaperDetail.jsx";
 import BrandMark from "./components/BrandMark.jsx";
 import { GitHubIcon } from "./components/Icons.jsx";
@@ -179,7 +180,8 @@ export default function App() {
           <div className="container page-body">
             {tab === "blog" ? <BlogTab lang={lang} postId={route.postId} />
               : tab === "graph" ? <GraphTab lang={lang} kind={route.graphKind} focusId={new URLSearchParams(location.search).get("paper")} />
-                : tab === "notFound" ? <NotFound copy={copy} />
+                : tab === "rfcs" ? <RfcsTab lang={lang} slug={route.rfcSlug} />
+                  : tab === "notFound" ? <NotFound copy={copy} />
                   : (
                     <>
                       {/* The list stays mounted under a detail page, so its filters survive the round trip. */}
