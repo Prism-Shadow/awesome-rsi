@@ -3,7 +3,7 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/deploy.yml"]
+    paths: ["site/**", "rfcs/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
 
 # Permissions the GITHUB_TOKEN needs to publish to Pages.
@@ -25,13 +25,24 @@ jobs:
         working-directory: site
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
           cache-dependency-path: site/package-lock.json
       - run: npm ci
+      - name: Restore RFC PR status cache
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.cache/artspec
+          key: artspec-rfc-prs-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            artspec-rfc-prs-${{ runner.os }}-
       - run: npm run build
+        env:
+          GH_TOKEN: ${{ github.token }}
       - uses: actions/upload-pages-artifact@v3
         with:
           # Path is relative to the repository root, not the working-directory.
