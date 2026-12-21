@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.25282",
+    nickname: "RoVeRSI",
+    title: "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    authors: ["Hui Liu", "Ziwei Wu", "Ziwei Dong", "Yan Han", "Juanhui Li", "Xing Wu", "Hongye Sun", "Rui Mao", "Zhiji Liu", "Qi He"], authorCount: 10,
+    published: "2026-12-15", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-21",
+    summary: "Proposes edits to instructions and decision rules from noisy feedback and past attempts, uses cumulative score differences on later tasks to decide whether to adopt each edit, and keeps comparing runs with and without the edit to detect when to roll it back along with dependent changes.",
+    summaryZh: "结合含噪反馈与历史修改记录修订指令和决策规则，在后续任务上用同一份反馈为新旧两版打分，按累计分差决定是否采纳，并持续验证已生效的修改，必要时连同依赖它的改动一并撤回。",
+  },
+  {
     id: "2612.19018",
     nickname: "HarnessKG",
     title: "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
