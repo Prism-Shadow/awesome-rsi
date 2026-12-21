@@ -643,3 +643,27 @@ test('HarnessKG has its original abstract, verified taxonomy labels, and bibliog
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
   }
 });
+
+test('RoVeRSI has its original abstract, rolling verification profile, and verified bibliography links', () => {
+  const id = '2612.25282';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.nickname, 'RoVeRSI');
+  assert.equal(method.authors.length, 10);
+  assert.equal(method.published, '2026-12-15');
+  assert.deepEqual(methodInstitutions[id], ['Microsoft']);
+  assert.ok(methodAbstracts[id].startsWith('Recursive self-improvement (RSI) enables'));
+  assert.ok(methodAbstracts[id].includes('RoVeRSI can evolve incrementally'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Context', 'Memory', 'Skill']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Online']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Benchmark score']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  assert.deepEqual(methodTaxonomy[id].source, ['Benchmark', 'Train/dev set', 'Environment', 'Executable verifier', 'LLM feedback']);
+  assert.deepEqual(methodTaxonomy[id].feedback, ['Score', 'Binary', 'Non-binary', 'Non-score', 'Other']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Batch']);
+  assert.deepEqual(methodTaxonomy[id].scope, ['Specialized']);
+  for (const target of ['2505.22954', '2507.19457', '2509.25140', '2510.04618', '2603.28052', '2605.09998', '2607.13683', '2609.14858', '2609.24972', '2611.18856']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
+  }
+});
