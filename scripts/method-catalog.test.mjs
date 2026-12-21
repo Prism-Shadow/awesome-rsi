@@ -643,3 +643,28 @@ test('HarnessKG has its original abstract, verified taxonomy labels, and bibliog
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target), target);
   }
 });
+
+test('EvoGraph records its history-aware skill updates, publication and verified references', () => {
+  const id = '2612.28888';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.nickname, 'EvoGraph');
+  assert.equal(method.authors.length, 6);
+  assert.equal(method.published, '2026-12-17');
+  assert.equal(method.venue, 'ICLR 2027');
+  assert.equal(method.status, 'accepted');
+  assert.deepEqual(methodInstitutions[id], ['Zhejiang University', 'Ant Group']);
+  assert.ok(methodAbstracts[id].includes('EvoGraph maintains an Evolution History Graph (EHG)'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Context', 'Memory', 'Skill']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline → Online']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Artifact validation']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  assert.deepEqual(methodTaxonomy[id].source, ['Benchmark', 'Train/dev set', 'Environment', 'Executable verifier']);
+  assert.deepEqual(methodTaxonomy[id].feedback, ['Score', 'Binary', 'Non-score', 'Other']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Trajectory', 'Batch']);
+  assert.deepEqual(methodTaxonomy[id].scope, ['General', 'Specialized']);
+  for (const target of ['2409.07429', '2505.22954', '2509.25140', '2510.04618', '2510.21614']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
+  }
+});
