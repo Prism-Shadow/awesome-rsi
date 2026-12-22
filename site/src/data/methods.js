@@ -10,6 +10,16 @@ export const methods = [
     summaryZh: "结合含噪反馈与历史修改记录修订指令和决策规则，在后续任务上用同一份反馈为新旧两版打分，按累计分差决定是否采纳，并持续验证已生效的修改，必要时连同依赖它的改动一并撤回。",
   },
   {
+    id: "2612.23990",
+    nickname: "UW-Evolve",
+    title: "UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control",
+    authors: ["Chenghao Liu", "Haoyu Liu", "WenKai Zhang", "Yilun Sun", "Yuanxiang Wang"], authorCount: 5,
+    published: "2026-12-15", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-22",
+    summary: "Groups failures by task, water conditions and error type to revise tools, workflows and memory rules for underwater perception and control while keeping model weights fixed. Edits must show reliable gains in paired trials, limit regressions and extra cost, and avoid raising the collision rate in control tasks. UW-Evolver also compares versions of its own program by verified gain per unit of evolution cost.",
+    summaryZh: "在模型参数固定的情况下，按任务类型、水况和错误类型归纳失败轨迹，修订水下感知与控制所用的工具、工作流和记忆规则。新旧版本在同一批任务上配对验证，要求增益可靠、原有任务的性能降幅和执行成本增幅均不超限，且控制任务的碰撞率不升高。UW-Evolver 还依据单位演化成本带来的有效增益，决定是否更新自身程序。",
+  },
+  {
     id: "2612.19018",
     nickname: "HarnessKG",
     title: "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
