@@ -10,6 +10,16 @@ export const methods = [
     summaryZh: "从编程任务的执行轨迹和测试结果中提取经验，对照演化历史图中的新旧版本，跳过重复内容、补全已有技能或新建可独立复用的技能，并将检索和修改限定在通用技能及当前仓库的专用技能范围内。",
   },
   {
+    id: "2612.25282",
+    nickname: "RoVeRSI",
+    title: "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    authors: ["Hui Liu", "Ziwei Wu", "Ziwei Dong", "Yan Han", "Juanhui Li", "Xing Wu", "Hongye Sun", "Rui Mao", "Zhiji Liu", "Qi He"], authorCount: 10,
+    published: "2026-12-15", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-21",
+    summary: "Proposes edits to instructions and decision rules from noisy feedback and past attempts, uses cumulative score differences on later tasks to decide whether to adopt each edit, and keeps comparing runs with and without the edit to detect when to roll it back along with dependent changes.",
+    summaryZh: "结合含噪反馈与历史修改记录修订指令和决策规则，在后续任务上用同一份反馈为新旧两版打分，按累计分差决定是否采纳，并持续验证已生效的修改，必要时连同依赖它的改动一并撤回。",
+  },
+  {
     id: "2612.19018",
     nickname: "HarnessKG",
     title: "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
