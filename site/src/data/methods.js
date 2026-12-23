@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2609.35530",
+    nickname: "AutoRef",
+    title: "AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation",
+    authors: ["Yuta Oshima", "Ku Onoda", "Yusuke Iwasawa", "Masahiro Suzuki", "Yutaka Matsuo", "Hiroki Furuta"], authorCount: 6,
+    published: "2026-09-28", year: 2026, venue: "ICLR 2027", status: "accepted",
+    added: "2026-12-23",
+    summary: "Lets a coding agent rewrite the harness code around a frozen image generator and reasoning model. The agent reads scores, evaluator rationales, traces, and images from the training tasks, while separate validation tasks rank the candidates and keep a beam of the best harnesses for the next round.",
+    summaryZh: "由编程智能体在冻结的图像生成模型与推理模型外改写 Harness 代码：智能体只能读取训练任务上的分数、评审理由、执行轨迹和生成图像，候选方案则由另一组验证任务排序，排名靠前的多个 Harness 进入下一轮搜索。",
+  },
+  {
     id: "2612.28888",
     nickname: "EvoGraph",
     title: "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
