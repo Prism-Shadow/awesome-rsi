@@ -692,3 +692,24 @@ test('EvoGraph records its history-aware skill updates, publication and verified
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
   }
 });
+
+test('AutoRef has its original abstract, harness search profile, and verified bibliography links', () => {
+  const id = '2609.35530';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.nickname, 'AutoRef');
+  assert.equal(method.authors.length, 6);
+  assert.equal(method.published, '2026-09-28');
+  assert.equal(method.venue, 'ICLR 2027');
+  assert.deepEqual(methodInstitutions[id], ['The University of Tokyo']);
+  assert.ok(methodAbstracts[id].startsWith('Recent image generation models can take multiple reference images'));
+  assert.ok(methodAbstracts[id].includes('a coding agent iteratively rewrites the harness code'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Harness code', 'Context']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Benchmark score']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  for (const target of ['2505.22954', '2507.19457', '2603.28052', '2604.25850', '2606.09498', '2608.19880']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
+  }
+});
