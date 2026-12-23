@@ -644,6 +644,31 @@ test('HarnessKG has its original abstract, verified taxonomy labels, and bibliog
   }
 });
 
+test('UW-Evolve has its original abstract, underwater harness profile, and verified bibliography links', () => {
+  const id = '2612.23990';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.nickname, 'UW-Evolve');
+  assert.equal(method.authors.length, 5);
+  assert.equal(method.published, '2026-12-15');
+  assert.deepEqual(methodInstitutions[id], ['Tongji University']);
+  assert.ok(methodAbstracts[id].startsWith('Vision-language models (VLMs) are evolving'));
+  assert.ok(methodAbstracts[id].includes('we develop UW-Harness'));
+  assert.ok(methodAbstracts[id].includes('UW-Evolver'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Non-parametric', 'Harness code', 'Context', 'Memory', 'Skill']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Artifact validation', 'Benchmark score', 'Combined metrics']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Teacher']);
+  assert.deepEqual(methodTaxonomy[id].source, ['Train/dev set', 'Environment', 'Executable verifier']);
+  assert.deepEqual(methodTaxonomy[id].feedback, ['Score', 'Binary', 'Non-binary', 'Non-score', 'Other']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Batch']);
+  assert.deepEqual(methodTaxonomy[id].scope, ['Specialized']);
+  for (const target of ['2409.07429', '2410.04444', '2505.22954', '2603.19461', '2603.28052', '2606.09498', '2607.13683', '2608.23552', '2609.24974', '2610.26770', '2611.18856']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
+  }
+});
+
 test('RoVeRSI has its original abstract, rolling verification profile, and verified bibliography links', () => {
   const id = '2612.25282';
   const method = methods.find((entry) => entry.id === id);
