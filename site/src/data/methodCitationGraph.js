@@ -1,6 +1,12 @@
 // Verified against the bibliography text of the local paper PDFs.
 // Each edge points from the citing method to the method it references.
 export const methodCitationEdges = [
+  { source: "2612.36903", target: "2409.07429", verifiedBy: "paper-pdf" },
+  { source: "2612.36903", target: "2502.12110", verifiedBy: "paper-pdf" },
+  { source: "2612.36903", target: "2504.07952", verifiedBy: "paper-pdf" },
+  { source: "2612.36903", target: "2509.25140", verifiedBy: "paper-pdf" },
+  { source: "2612.36903", target: "2510.04618", verifiedBy: "paper-pdf" },
+  { source: "2612.36903", target: "2606.01139", verifiedBy: "paper-pdf" },
   { source: "2612.28888", target: "2409.07429", verifiedBy: "paper-pdf" },
   { source: "2612.28888", target: "2505.22954", verifiedBy: "paper-pdf" },
   { source: "2612.28888", target: "2509.25140", verifiedBy: "paper-pdf" },

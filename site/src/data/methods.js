@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.36903",
+    nickname: "Skill-CoE",
+    title: "Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents",
+    authors: ["Yizhong Zhang", "Haotian Zhang", "Ao Yu", "Zhenya Huang", "Qi Liu", "Shijin Wang"], authorCount: 6,
+    published: "2026-12-22", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-23",
+    summary: "Uses the same batch of execution traces to revise the current skill and independently write a second candidate from scratch. Skill-CoE compares all three versions on the same tasks, ranks trajectories by reward and selects the version with the lowest mean preference loss as the base. It draws on steps that other versions handle better and keeps the recombined skill only if it further reduces that loss.",
+    summaryZh: "用同一批执行轨迹修订原有技能，并在不读取原文的情况下独立重建另一版。逐题对照原版、修订版和重建版的执行记录，按任务回报判断轨迹优劣。以平均偏好损失最低的一版为底稿，吸收其他版本在具体任务上的有效步骤，只有损失进一步降低才采用重组版。",
+  },
+  {
     id: "2612.28888",
     nickname: "EvoGraph",
     title: "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",

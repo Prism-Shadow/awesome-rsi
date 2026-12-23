@@ -116,6 +116,10 @@ export const methodFilterDimensions = [
 ];
 
 export const methodTaxonomy = {
+  // §§3.1–3.3 and Fig. 2: separate editing calls revise and reconstruct a skill from each training batch. The frozen agent reads one skill document in context. Other versions can contribute procedures to the selected base (Graph).
+  // Appendices B.2 and C: environment returns and spreadsheet checks determine trajectory preferences. Separate LLM calls explain behavior and failures to the editor, while observations and execution logs supply additional evidence.
+  // Eq. (11), §4.1 and Appendices A.3–A.4: edits must pass format, unit ID and length checks and reduce mean preference loss relative to the base. Within each benchmark, validation selects the final skill to freeze for testing.
+  "2612.36903": { artifact: ["Non-parametric", "Context", "Skill"], mode: ["Offline"], topology: ["Graph"], selection: ["Artifact validation", "Benchmark score"], updater: ["Teacher"], source: ["Train/dev set", "Environment", "Executable verifier", "LLM feedback"], feedback: ["Score", "Binary", "Non-binary", "Non-score", "LLM-as-a-judge", "Other"], frequency: ["Batch"], scope: ["Specialized"] },
   // §§3.2–3.4, §4.1 and Appendix D.1: initialize the history graph on SWE-smith, then update it online on SWE-bench Verified or Pro. The coding agent can invoke active general and repository-local skills. A separate editor consults multiple predecessors after each task.
   // Appendices A.5–A.7: pass/fail outcomes, execution traces and test logs inform edits. The editor checks evidence, coverage and repository scope before writing a skill. A periodic pass checks for redundant skills to merge within the same scope every 100 maintenance rounds.
   "2612.28888": { artifact: ["Non-parametric", "Context", "Memory", "Skill"], mode: ["Offline → Online"], topology: ["Graph"], selection: ["Artifact validation"], updater: ["Teacher"], source: ["Benchmark", "Train/dev set", "Environment", "Executable verifier"], feedback: ["Score", "Binary", "Non-score", "Other"], frequency: ["Trajectory", "Batch"], scope: ["General", "Specialized"] },

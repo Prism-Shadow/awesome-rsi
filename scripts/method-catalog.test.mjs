@@ -692,3 +692,27 @@ test('EvoGraph records its history-aware skill updates, publication and verified
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
   }
 });
+
+test('Skill-CoE records batch skill recombination, validation and verified references', () => {
+  const id = '2612.36903';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.nickname, 'Skill-CoE');
+  assert.equal(method.authors.length, 6);
+  assert.equal(method.published, '2026-12-22');
+  assert.deepEqual(methodInstitutions[id], ['University of Science and Technology of China', 'iFLYTEK Co., Ltd.']);
+  assert.ok(methodAbstracts[id].includes('Skill-CoE constructs two evolution candidates'));
+  assert.deepEqual(methodTaxonomy[id], {
+    artifact: ['Non-parametric', 'Context', 'Skill'],
+    mode: ['Offline'],
+    topology: ['Graph'],
+    selection: ['Artifact validation', 'Benchmark score'],
+    updater: ['Teacher'],
+    source: ['Train/dev set', 'Environment', 'Executable verifier', 'LLM feedback'],
+    feedback: ['Score', 'Binary', 'Non-binary', 'Non-score', 'LLM-as-a-judge', 'Other'],
+    frequency: ['Batch'],
+    scope: ['Specialized'],
+  });
+  for (const target of ['2409.07429', '2502.12110', '2504.07952', '2509.25140', '2510.04618', '2606.01139']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
+  }
+});
