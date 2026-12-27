@@ -724,3 +724,30 @@ test('EvoGraph records its history-aware skill updates, publication and verified
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
   }
 });
+
+test('Multivac-RSI records its Unified Loop and Gate platform, taxonomy, and verified references', () => {
+  const id = '2612.39353';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.nickname, 'Multivac-RSI');
+  assert.equal(method.title, 'Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate');
+  assert.equal(method.authors.length, 9);
+  assert.equal(method.authorCount, 9);
+  assert.equal(method.published, '2026-12-23');
+  assert.equal(method.venue, 'arXiv preprint');
+  assert.equal(method.status, 'preprint');
+  assert.deepEqual(methodInstitutions[id], ['Shanghai Artificial Intelligence Laboratory', 'Shanghai Jiao Tong University', 'Fudan University']);
+  assert.ok(methodAbstracts[id].startsWith('We present Multivac-RSI, a platform for general recursive self-improvement'));
+  assert.ok(!/\\|\$|--/.test(methodAbstracts[id]));
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Parametric', 'Non-parametric', 'Harness code', 'Context', 'Other artifact']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Sequential', 'Tree', 'Graph']);
+  assert.deepEqual(methodTaxonomy[id].selection, ['Benchmark score', 'Combined metrics']);
+  assert.deepEqual(methodTaxonomy[id].updater, ['Self', 'Teacher']);
+  assert.deepEqual(methodTaxonomy[id].source, ['Benchmark', 'Train/dev set', 'Environment', 'Executable verifier']);
+  assert.deepEqual(methodTaxonomy[id].feedback, ['Score', 'Binary', 'Non-binary', 'Non-score', 'Other']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Batch']);
+  assert.deepEqual(methodTaxonomy[id].scope, ['Specialized']);
+  for (const target of ['2507.19457', '2603.28052', '2510.21614', '2410.04444', '2505.22954', '2510.04618', '2506.10943', '2603.19461']) {
+    assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
+  }
+});

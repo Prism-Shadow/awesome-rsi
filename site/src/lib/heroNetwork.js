@@ -13,7 +13,7 @@ export const HUB_COUNT = 12;
 const LAYOUT_HUB_AREA = { left: HEADLINE_EDGE + 40, right: 860, top: 80, bottom: 510 };
 // The same area once the layout is stretched to the hero canvas.
 export const HUB_AREA = { ...LAYOUT_HUB_AREA, left: LAYOUT_HUB_AREA.left * STRETCH, right: LAYOUT_HUB_AREA.right * STRETCH };
-const LLOYD_ROUNDS = 6;
+const LLOYD_ROUNDS = 10;
 const SAMPLE_STEP = 8;
 // How far a hub's move carries the nodes around it.
 const FOLLOW_RADIUS = 80;

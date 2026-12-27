@@ -1,4 +1,5 @@
 export const methodInstitutions = {
+  "2612.39353": ["Shanghai Artificial Intelligence Laboratory", "Shanghai Jiao Tong University", "Fudan University"],
   "2612.28888": ["Zhejiang University", "Ant Group"],
   "2612.35114": ["Nanyang Technological University", "Huazhong University of Science and Technology", "Carnegie Mellon University", "United Arab Emirates University"],
   "2612.25282": ["Microsoft"],
