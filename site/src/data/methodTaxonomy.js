@@ -116,6 +116,8 @@ export const methodFilterDimensions = [
 ];
 
 export const methodTaxonomy = {
+  // Sections 2 and 4: a fixed protocol checker admits first turns generated on training tasks; LoRA merges into the parent. No held-out benchmark score gates checkpoint retention.
+  "2612.15369": {"artifact":["Parametric"],"mode":["Offline"],"topology":["Sequential"],"selection":["No validation"],"updater":["Self"],"source":["Train/dev set","Executable verifier"],"feedback":["Score","Binary"],"frequency":["Batch"],"scope":["Specialized"]},
   // §§3.2–3.4, §4.1 and Appendix D.1: initialize the history graph on SWE-smith, then update it online on SWE-bench Verified or Pro. The coding agent can invoke active general and repository-local skills. A separate editor consults multiple predecessors after each task.
   // Appendices A.5–A.7: pass/fail outcomes, execution traces and test logs inform edits. The editor checks evidence, coverage and repository scope before writing a skill. A periodic pass checks for redundant skills to merge within the same scope every 100 maintenance rounds.
   "2612.28888": { artifact: ["Non-parametric", "Context", "Memory", "Skill"], mode: ["Offline → Online"], topology: ["Graph"], selection: ["Artifact validation"], updater: ["Teacher"], source: ["Benchmark", "Train/dev set", "Environment", "Executable verifier"], feedback: ["Score", "Binary", "Non-score", "Other"], frequency: ["Trajectory", "Batch"], scope: ["General", "Specialized"] },
