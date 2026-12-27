@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.15369",
+    nickname: "RCI Sharing Analysis",
+    title: "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+    authors: ["Di Zhu", "Zihan Chen", "Lei Nico Zheng"], authorCount: 3,
+    published: "2026-12-09", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-26", arxiv: "https://arxiv.org/abs/2612.15369",
+    summary: "Rebuilds four generations of recursive collective intelligence with LoRA in two independent lineages; groups increasingly share private facts, but reasoning conditional on available facts remains stable on HiddenBench.",
+    summaryZh: "使用 LoRA 在两个独立实验链中复现四代递归集体智能训练；模型群体越来越充分地分享私有事实，但在 HiddenBench 上，给定可用事实后的推理准确率保持稳定。",
+  },
+  {
     id: "2612.28888",
     nickname: "EvoGraph",
     title: "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
