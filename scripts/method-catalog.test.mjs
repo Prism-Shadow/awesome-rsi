@@ -724,3 +724,18 @@ test('EvoGraph records its history-aware skill updates, publication and verified
     assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === target && edge.verifiedBy === 'paper-pdf'), target);
   }
 });
+
+
+test('RCI sharing analysis records the persistent parameter update and verified reference', () => {
+  const id = '2612.15369';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.title, 'Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups');
+  assert.equal(method.published, '2026-12-09');
+  assert.equal(method.status, 'preprint');
+  assert.deepEqual(methodTaxonomy[id].artifact, ['Parametric']);
+  assert.deepEqual(methodTaxonomy[id].mode, ['Offline']);
+  assert.deepEqual(methodTaxonomy[id].topology, ['Sequential']);
+  assert.deepEqual(methodTaxonomy[id].frequency, ['Batch']);
+  assert.ok(methodAbstracts[id].includes('7,326 runs'));
+  assert.ok(methodCitationEdges.some((edge) => edge.source === id && edge.target === '2505.22954' && edge.verifiedBy === 'paper-html'));
+});
