@@ -10,6 +10,16 @@ export const methods = [
     summaryZh: "从编程任务的执行轨迹和测试结果中提取经验，对照演化历史图中的新旧版本，跳过重复内容、补全已有技能或新建可独立复用的技能，并将检索和修改限定在通用技能及当前仓库的专用技能范围内。",
   },
   {
+    id: "2612.35114",
+    nickname: "CLS-RSI",
+    title: "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+    authors: ["Ziyang Zhou", "Fangzhou Xie", "Ziqi Liu", "Moayad Aloqaily", "Kun Wang", "Yang Liu"], authorCount: 6,
+    published: "2026-12-21", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-28",
+    summary: "After each training batch, a separate worker proposes edits to the agent’s prompt, skills or tool code. The agent retries failed tasks and a sample of solved tasks to check that fixes outnumber regressions. Every three batches, the system disables one recent skill at a time and reruns tasks that used it. Development scores, run-to-run variation and token cost guide the final choice of rules for the core prompt.",
+    summaryZh: "每批训练结束后，独立的更新模型提出对提示、技能或工具代码的修改方案。Agent 重做未通过的任务和部分已通过的任务，检验修改后新通过的任务是否多于新增失败的任务。每完成三批任务，系统逐项停用新技能，复测此前调用过该技能的任务，判断它是否值得保留。最后结合开发集得分、重测波动和 token 消耗，决定哪些规则写入核心提示。",
+  },
+  {
     id: "2612.25282",
     nickname: "RoVeRSI",
     title: "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
