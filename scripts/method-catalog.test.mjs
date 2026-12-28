@@ -668,6 +668,38 @@ test('RoVeRSI has its original abstract, rolling verification profile, and verif
   }
 });
 
+test('CLS-RSI records paired admission, periodic skill reviews and verified references', () => {
+  const id = '2612.35114';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.nickname, 'CLS-RSI');
+  assert.equal(method.published, '2026-12-21');
+  assert.deepEqual(method.authors, ['Ziyang Zhou', 'Fangzhou Xie', 'Ziqi Liu', 'Moayad Aloqaily', 'Kun Wang', 'Yang Liu']);
+  assert.deepEqual(methodInstitutions[id], [
+    'Nanyang Technological University', 'Huazhong University of Science and Technology',
+    'Carnegie Mellon University', 'United Arab Emirates University',
+  ]);
+  assert.ok(methodAbstracts[id].startsWith('Recursive self-improving (RSI) agents learn'));
+  assert.ok(methodAbstracts[id].includes('a slow sleep stage moves a skill into the always-on core'));
+  assert.deepEqual(methodTaxonomy[id], {
+    artifact: ['Non-parametric', 'Harness code', 'Context', 'Memory', 'Skill'],
+    mode: ['Offline'],
+    topology: ['Graph'],
+    selection: ['Artifact validation', 'Benchmark score', 'Combined metrics'],
+    updater: ['Teacher'],
+    source: ['Train/dev set', 'Environment', 'Executable verifier'],
+    feedback: ['Score', 'Binary', 'Non-binary', 'Non-score', 'Ground truth', 'Other'],
+    frequency: ['Batch'],
+    scope: ['General', 'Specialized'],
+  });
+  const references = methodCitationEdges.filter((edge) => edge.source === id && edge.verifiedBy === 'paper-pdf');
+  for (const target of [
+    '2505.22954', '2507.19457', '2509.25140', '2510.04618', '2603.28052', '2604.25850',
+    '2606.09498', '2607.15524', '2608.07545', '2608.15071', '2609.14857', '2609.24972',
+  ]) {
+    assert.ok(references.some((edge) => edge.target === target), target);
+  }
+});
+
 test('EvoGraph records its history-aware skill updates, publication and verified references', () => {
   const id = '2612.28888';
   const method = methods.find((entry) => entry.id === id);
