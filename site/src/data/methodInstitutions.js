@@ -1,4 +1,12 @@
 export const methodInstitutions = {
+  "2612.28888": ["Zhejiang University", "Ant Group"],
+  "2612.35114": ["Nanyang Technological University", "Huazhong University of Science and Technology", "Carnegie Mellon University", "United Arab Emirates University"],
+  "2612.25282": ["Microsoft"],
+  "2612.19018": ["University of Porto"],
+  "2612.25663": ["University of California, Santa Barbara", "University of California, Santa Cruz", "Emory University", "University of Pennsylvania"],
+  "2612.20695": ["Computer Network Information Center, Chinese Academy of Sciences", "Dalian University of Technology", "Durham University"],
+  "2610.17718": ["Zhejiang University", "Ant Group, AFu Team", "Shanghai Artificial Intelligence Laboratory", "Shanghai Jiao Tong University"],
+  "2612.22033": ["Hong Kong Baptist University"],
   "2612.16674": ["Harbin Institute of Technology", "Harbin Institute of Technology Beijing Research Institute", "Tencent"],
   "2612.07186": ["NashNova Research"],
   "2611.37495": ["BGI Research", "University of Chinese Academy of Sciences", "Zhongguancun Academy", "Capital Medical University"],
