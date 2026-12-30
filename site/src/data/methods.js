@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2612.39353",
+    nickname: "Multivac-RSI",
+    title: "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    authors: ["Guanxu Chen", "Qihao Lin", "Jingyi Yang", "Xiaoya Lu", "Xuhao Hu", "Bo Zhang", "Xia Hu", "Zhuan Shi", "Jing Shao"], authorCount: 9,
+    published: "2026-12-23", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-27",
+    summary: "Pairs a Unified Loop that composes and dynamically rewrites evolutionary algorithms, including self-similar recursive nesting so agents can iterate on their own improvement methods, with a Unified Gate that mediates controlled access to heterogeneous devices and environments for safe execution and reliable evaluation.",
+    summaryZh: "把可灵活组合并动态改写进化算法的 Unified Loop（支持自相似递归嵌套，使智能体能够迭代自身的改进方法）与统一管控异构设备及运行环境的 Unified Gate 配对，在保证安全执行与可靠评估的前提下，跨多模态通道与多种设备验证科学发现、电脑操作、具身操作与网络优化等任务。",
+  },
+  {
     id: "2612.28888",
     nickname: "EvoGraph",
     title: "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
