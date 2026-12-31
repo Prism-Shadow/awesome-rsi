@@ -20,16 +20,6 @@ export const methods = [
     summaryZh: "每批训练结束后，独立的更新模型提出对提示、技能或工具代码的修改方案。Agent 重做未通过的任务和部分已通过的任务，检验修改后新通过的任务是否多于新增失败的任务。每完成三批任务，系统逐项停用新技能，复测此前调用过该技能的任务，判断它是否值得保留。最后结合开发集得分、重测波动和 token 消耗，决定哪些规则写入核心提示。",
   },
   {
-    id: "2612.44407",
-    nickname: "SEAMS",
-    title: "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
-    authors: ["Xiaoyang Weng", "Baibei Ji", "Juntao Li"], authorCount: 3,
-    published: "2026-12-28", year: 2026, venue: "arXiv preprint", status: "preprint",
-    added: "2026-12-31",
-    summary: "SEAMS uses independent trials to decide which harness components an editor can change. After each batch, the editor revises the harness using execution traces, and the agent repeats the same tasks. SEAMS keeps valid, runnable revisions even when scores fall. Repeated regressions can suspend further edits to a component without undoing past changes. A new repair need can restore permission to try another edit.",
-    summaryZh: "SEAMS 先通过多次独立试验，确定执行框架中哪些组件可以修改。每批任务结束后，独立的编辑智能体根据执行记录修改框架，执行智能体再用新版重做同一批任务。只要改动符合权限和结构要求且评测有效，即使得分下降，系统也会保留新版。若涉及某个组件的修改多次伴随降分，系统可暂停对该组件的后续修改。出现新的修复需求时，系统可再次允许试改。",
-  },
-  {
     id: "2612.25282",
     nickname: "RoVeRSI",
     title: "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
@@ -58,6 +48,16 @@ export const methods = [
     added: "2026-12-17",
     summary: "Uses the evolving Pareto frontier to choose underperforming objectives or sparsely covered trade-off regions as search directions, maintains a teacher-side natural-language NavSkill base distilled from prior successes and failures to guide targeted edits to five harness hooks, screens candidates with pilot evaluations before full multi-objective evaluation, and freezes the final validation frontier for held-out testing.",
     summaryZh: "利用持续更新的 Pareto 前沿选择表现较弱的优化目标或覆盖不足的权衡区域作为搜索方向，并把历史成功与失败经验蒸馏成教师侧自然语言 NavSkill 技能库以指导五类 Harness Hook 的定向修改；候选先在共享子集上试点筛选再做完整多目标评测，最终在验证前沿上冻结后仅于留出测试集评估一次。",
+  },
+  {
+    id: "2612.44407",
+    nickname: "SEAMS",
+    title: "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+    authors: ["Xiaoyang Weng", "Baibei Ji", "Juntao Li"], authorCount: 3,
+    published: "2026-12-28", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2026-12-31",
+    summary: "SEAMS uses independent trials to decide which harness components an editor can change. After each batch, the editor revises the harness using execution traces, and the agent repeats the same tasks. SEAMS keeps valid, runnable revisions even when scores fall. Repeated regressions can suspend further edits to a component without undoing past changes. A new repair need can restore permission to try another edit.",
+    summaryZh: "SEAMS 先通过多次独立试验，确定执行框架中哪些组件可以修改。每批任务结束后，独立的编辑智能体根据执行记录修改框架，执行智能体再用新版重做同一批任务。只要改动符合权限和结构要求且评测有效，即使得分下降，系统也会保留新版。若涉及某个组件的修改多次伴随降分，系统可暂停对该组件的后续修改。出现新的修复需求时，系统可再次允许试改。",
   },
   {
     id: "2612.20695",
