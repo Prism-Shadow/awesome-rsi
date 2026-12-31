@@ -668,6 +668,34 @@ test('RoVeRSI has its original abstract, rolling verification profile, and verif
   }
 });
 
+test('SEAMS records adaptive editing permissions, batch feedback and verified references', () => {
+  const id = '2612.44407';
+  const method = methods.find((entry) => entry.id === id);
+  assert.equal(method.nickname, 'SEAMS');
+  assert.equal(method.published, '2026-12-28');
+  assert.deepEqual(method.authors, ['Xiaoyang Weng', 'Baibei Ji', 'Juntao Li']);
+  assert.deepEqual(methodInstitutions[id], ['Soochow University']);
+  assert.ok(methodAbstracts[id].includes('Self-Evolution with Adaptive Modification Scope'));
+  assert.deepEqual(methodTaxonomy[id], {
+    artifact: ['Non-parametric', 'Harness code', 'Context', 'Memory', 'Skill'],
+    mode: ['Offline'],
+    topology: ['Graph'],
+    selection: ['Artifact validation', 'Benchmark score'],
+    updater: ['Teacher'],
+    source: ['Benchmark', 'Train/dev set', 'Environment', 'Executable verifier'],
+    feedback: ['Score', 'Binary', 'Non-binary', 'Non-score', 'Other'],
+    frequency: ['Batch'],
+    scope: ['General', 'Specialized'],
+  });
+  const references = methodCitationEdges.filter((edge) => edge.source === id && edge.verifiedBy === 'paper-pdf');
+  for (const target of [
+    '2505.22954', '2507.19457', '2510.04618', '2603.28052',
+    '2604.25850', '2606.06324', '2606.09498', '2609.24972',
+  ]) {
+    assert.ok(references.some((edge) => edge.target === target), target);
+  }
+});
+
 test('CLS-RSI records paired admission, periodic skill reviews and verified references', () => {
   const id = '2612.35114';
   const method = methods.find((entry) => entry.id === id);
