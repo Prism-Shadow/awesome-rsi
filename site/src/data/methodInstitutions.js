@@ -1,6 +1,7 @@
 export const methodInstitutions = {
   "2612.28888": ["Zhejiang University", "Ant Group"],
   "2612.35114": ["Nanyang Technological University", "Huazhong University of Science and Technology", "Carnegie Mellon University", "United Arab Emirates University"],
+  "2612.44407": ["Soochow University"],
   "2612.25282": ["Microsoft"],
   "2612.19018": ["University of Porto"],
   "2612.25663": ["University of California, Santa Barbara", "University of California, Santa Cruz", "Emory University", "University of Pennsylvania"],
