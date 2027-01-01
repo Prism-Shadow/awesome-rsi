@@ -116,6 +116,9 @@ export const methodFilterDimensions = [
 ];
 
 export const methodTaxonomy = {
+  // §§3.3–3.4: each round's trajectories are written into one continuing store before the next round begins, and later attempts retrieve from it (Online, Sequential, Batch). Separate LLM or agentic writers, not the acting agents, form the entries (Teacher).
+  // §§3.1 and 4.1: trajectories and the benchmark verifiers' binary outcomes inform the lessons. Entries are written without an evaluation gate; the optional store review only re-scopes and merges them (No validation). Lessons are shared across seven task sources (General).
+  "2611.10439": { artifact: ["Non-parametric", "Memory"], mode: ["Online"], topology: ["Sequential"], selection: ["No validation"], updater: ["Teacher"], source: ["Benchmark", "Environment", "Executable verifier"], feedback: ["Score", "Binary", "Non-score", "Other"], frequency: ["Batch"], scope: ["General"] },
   // §§3.2–3.4, §4.1 and Appendix D.1: initialize the history graph on SWE-smith, then update it online on SWE-bench Verified or Pro. The coding agent can invoke active general and repository-local skills. A separate editor consults multiple predecessors after each task.
   // Appendices A.5–A.7: pass/fail outcomes, execution traces and test logs inform edits. The editor checks evidence, coverage and repository scope before writing a skill. A periodic pass checks for redundant skills to merge within the same scope every 100 maintenance rounds.
   "2612.28888": { artifact: ["Non-parametric", "Context", "Memory", "Skill"], mode: ["Offline → Online"], topology: ["Graph"], selection: ["Artifact validation"], updater: ["Teacher"], source: ["Benchmark", "Train/dev set", "Environment", "Executable verifier"], feedback: ["Score", "Binary", "Non-score", "Other"], frequency: ["Trajectory", "Batch"], scope: ["General", "Specialized"] },

@@ -1,5 +1,15 @@
 export const methods = [
   {
+    id: "2611.10439",
+    nickname: "MixUA",
+    title: "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction",
+    authors: ["Yunzhe Wang", "Mesut Erhan Unal", "Sheng Zhang", "Shabnam Ghadar", "Peng Tang"], authorCount: 5,
+    published: "2026-11-07", year: 2026, venue: "arXiv preprint", status: "preprint",
+    added: "2027-01-01",
+    summary: "Runs a mixed population of users and agents in rounds. After each round, separate memory writers turn every trajectory and its verifier outcome into lessons and assign each lesson to a user-agent pair, user, agent, or global scope, keeping protected content inside its owner's memory. An optional store review re-scopes and merges entries before later rounds retrieve them.",
+    summaryZh: "让多个用户与多个 Agent 组成的混合群体按轮次执行任务。每轮结束后，独立的记忆写入模型从每条轨迹及其验证结果中提炼经验，并归入用户-Agent 对、用户、Agent 或全局四种作用域之一，受保护的内容只留在所属用户的记忆中。可选的记忆库审查会重新划定作用域并合并重复条目，供后续轮次检索使用。",
+  },
+  {
     id: "2612.28888",
     nickname: "EvoGraph",
     title: "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
