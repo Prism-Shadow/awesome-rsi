@@ -1,5 +1,33 @@
 export const systems = [
   {
+    id: "teamevolver",
+    nickname: "TeamEvolver",
+    title: "TeamEvolver: Shared Agent Skill Evolution with Task Replay",
+    version: "cabac0f",
+    released: "2027-01-02",
+    added: "2027-01-02",
+    maintainers: "TeamEvolver contributors",
+    summary: "TeamEvolver uses feedback from real sessions to propose changes to shared agent skills. Full A/B replay compares a candidate with the current version on the tasks that motivated the edit and on historical regression cases. The next round starts from the published version and can use reviewers’ reasons for rejecting earlier edits.",
+    summaryZh: "TeamEvolver 从真实会话中提取反馈，为团队共享的 Agent 技能提出改动。完整 A/B 回放让候选版和当前版本分别执行触发改动的任务与历史回归用例。下一轮以已发布版本为基线，也会参考审核人驳回旧提案的原因。",
+    taxonomy: {
+      artifact: ["Non-parametric", "Context", "Memory", "Skill"],
+      mode: ["Online"],
+      topology: ["Sequential"],
+      selection: ["Artifact validation", "Combined metrics"],
+      updater: ["Teacher"],
+      source: ["Environment", "LLM feedback", "Human"],
+      feedback: ["Score", "Binary", "Non-score", "LLM-as-a-judge", "Other"],
+      frequency: ["Batch"],
+      scope: ["General", "Specialized"],
+    },
+    links: [
+      { label: "GitHub", labelZh: "GitHub", url: "https://github.com/leoriczhang/TeamEvolver" },
+      { label: "Source snapshot", labelZh: "源码快照", url: "https://github.com/leoriczhang/TeamEvolver/tree/cabac0fc81f1b7a8b9040fadf142757c1709f111" },
+      { label: "Skill evolution", labelZh: "技能进化", url: "https://github.com/leoriczhang/TeamEvolver/blob/main/docs/en/concepts/02-evolution-loop.md" },
+      { label: "Replay criteria", labelZh: "回放判据", url: "https://github.com/leoriczhang/TeamEvolver/blob/main/docs/en/concepts/04-true-replay.md" },
+    ],
+  },
+  {
     id: "reme",
     nickname: "ReMe",
     title: "ReMe: A Local-First, Self-Evolving Personal Knowledge Base for AI Agents",
