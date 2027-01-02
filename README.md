@@ -38,7 +38,7 @@ Awesome RSI collects **benchmarks, methods, and systems for Recursive Self-Impro
 
 <!-- BEGIN GENERATED COUNTS -->
 
-**177 method papers · 34 benchmark papers · 3 systems**
+**177 method papers · 34 benchmark papers · 4 systems**
 
 <!-- END GENERATED COUNTS -->
 
@@ -207,6 +207,7 @@ Prompts or working context are updated. Observations, feedback, and experience c
 
 | Paper or project | Publication |
 | :--- | :--- |
+| [TeamEvolver: Shared Agent Skill Evolution with Task Replay](https://github.com/leoriczhang/TeamEvolver) | Project · cabac0f |
 | [SEAMS: Harness Self-Evolution with Adaptive Modification Scope](https://arxiv.org/abs/2612.44407) | arXiv preprint |
 | [CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents](https://arxiv.org/abs/2612.35114) | arXiv preprint |
 | [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](https://arxiv.org/abs/2612.28888) | ICLR 2027 |
@@ -357,6 +358,7 @@ Information or experience is stored, updated, and retrieved across steps, trajec
 
 | Paper or project | Publication |
 | :--- | :--- |
+| [TeamEvolver: Shared Agent Skill Evolution with Task Replay](https://github.com/leoriczhang/TeamEvolver) | Project · cabac0f |
 | [SEAMS: Harness Self-Evolution with Adaptive Modification Scope](https://arxiv.org/abs/2612.44407) | arXiv preprint |
 | [CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents](https://arxiv.org/abs/2612.35114) | arXiv preprint |
 | [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](https://arxiv.org/abs/2612.28888) | ICLR 2027 |
@@ -461,6 +463,7 @@ Reusable strategies, procedures, workflows, or skill resources are created and r
 
 | Paper or project | Publication |
 | :--- | :--- |
+| [TeamEvolver: Shared Agent Skill Evolution with Task Replay](https://github.com/leoriczhang/TeamEvolver) | Project · cabac0f |
 | [SEAMS: Harness Self-Evolution with Adaptive Modification Scope](https://arxiv.org/abs/2612.44407) | arXiv preprint |
 | [CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents](https://arxiv.org/abs/2612.35114) | arXiv preprint |
 | [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](https://arxiv.org/abs/2612.28888) | ICLR 2027 |
